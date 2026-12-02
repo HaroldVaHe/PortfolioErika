@@ -6,3 +6,5 @@ dist/
 .vercel/
 *.log
 img/MMSE_Einmalige Vollmacht zur Warenabholung.pdf
+.vercel
+.env*

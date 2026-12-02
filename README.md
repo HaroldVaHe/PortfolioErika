@@ -1,6 +1,7 @@
 # Portafolio — Erika Alba
 
-Sitio estático construido con **Astro 7 + GSAP + Lenis**, listo para desplegar en Vercel.
+Sitio estático construido con **Astro 7 + GSAP + Lenis**, publicado en
+**[erika-alba.vercel.app](https://erika-alba.vercel.app/)**.
 
 - 13 fotografías + retrato, optimizadas en WebP con respaldo JPEG y variantes por tamaño.
 - Scroll suave con Lenis y animaciones de entrada con GSAP (`ScrollTrigger`), respetando
@@ -79,7 +80,9 @@ vercel.json               Cabeceras y caché
 
 ## Desplegar en Vercel
 
-**Opción A — repositorio de GitHub (recomendada)**
+El proyecto ya está desplegado y vinculado al proyecto `erika-alba` de Vercel.
+
+**Opción A — repositorio de GitHub (recomendada para deploys automáticos)**
 
 1. Subir el proyecto. Vercel detecta Astro automáticamente:
    - Build command: `npm run build`
@@ -90,17 +93,17 @@ vercel.json               Cabeceras y caché
 **Opción B — CLI**
 
 ```bash
-npx vercel
-npx vercel --prod
+npx vercel login
+npx vercel deploy --prod --yes --verify
 ```
 
-El archivo `.vercelignore` excluye `img/`, `scripts/`, `dist/`, `node_modules/` y los PDF,
-así que los originales de 28 MB y el documento personal no se suben.
+El archivo `.vercelignore` excluye `/img/`, `/scripts/`, `/dist/`, `node_modules/` y los PDF,
+así que los originales de 28 MB y el documento personal no se suben. Los patrones están
+anclados a la raíz para no excluir por error `src/scripts/` ni `public/assets/img/`.
 
 ## Dominio y metadatos
 
-La URL de ejemplo es `https://erika-alba.vercel.app`. Cuando el dominio final esté definido,
-cambiarlo en:
+La URL de producción es `https://erika-alba.vercel.app`. Si se cambia de dominio, actualizar:
 
 - `astro.config.mjs` → `site` (de ahí salen canonical, Open Graph y JSON-LD).
 - `public/robots.txt` → línea `Sitemap:`.
@@ -108,8 +111,8 @@ cambiarlo en:
 
 ## Rendimiento verificado
 
-- Lighthouse: **100** en rendimiento, accesibilidad, buenas prácticas y SEO.
-- LCP 1,6 s · TBT 0 ms · CLS 0 (emulación móvil de Lighthouse).
+- Lighthouse en producción: **100** en rendimiento, accesibilidad, buenas prácticas y SEO.
+- FCP 0,9 s · LCP 1,6 s · TBT 0 ms · CLS 0 (emulación móvil de Lighthouse).
 - Peso inicial ~1,1 MB en escritorio 1x; ~1,8 MB en móvil DPR 3. Cada visita descarga solo
   la variante que corresponde a su pantalla.
 - axe-core: 0 violaciones (incluido el visor abierto).

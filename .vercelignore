@@ -1,11 +1,14 @@
-img/
-scripts/
-dist/
-.astro/
-node_modules/
+# Rutas relativas a la raíz del proyecto. Los patrones con "/" inicial
+# evitan excluir por error src/scripts o public/assets/img.
+/img/
+/scripts/
+/dist/
+/.astro/
+/node_modules/
+/.vercel/
 *.pdf
-AboutMe&SocialMedia.txt
-README.md
-.git/
-.gitignore
-.vercelignore
+/AboutMe&SocialMedia.txt
+/README.md
+/.git/
+/.gitignore
+/.vercelignore
