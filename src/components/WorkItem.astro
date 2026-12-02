@@ -3,10 +3,9 @@ import type { Work } from "../data/works";
 
 interface Props {
   work: Work;
-  index: number;
 }
 
-const { work, index } = Astro.props;
+const { work } = Astro.props;
 
 const srcset = work.variants
   .map((variant) => `/assets/img/${variant.webp} ${variant.width}w`)
@@ -14,7 +13,6 @@ const srcset = work.variants
 
 const fullSrc = `/assets/img/${work.full.webp}`;
 const fallbackSrc = `/assets/img/${work.fallback.jpg ?? work.fallback.webp}`;
-const label = String(index + 1).padStart(2, "0");
 ---
 
 <figure class="work-item reveal">
@@ -41,10 +39,6 @@ const label = String(index + 1).padStart(2, "0");
           decoding="async"
         />
       </picture>
-    </span>
-    <span class="work-caption">
-      <span class="work-index">{label}</span>
-      <span>{work.title}</span>
     </span>
   </button>
 </figure>
