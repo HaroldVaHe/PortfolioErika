@@ -444,7 +444,7 @@ h2 {
   padding-bottom: 0.12em;
   border-bottom: 1px solid rgba(245, 241, 234, 0.32);
   font-family: var(--serif);
-  font-size: clamp(1.5rem, 4.3vw, 3.6rem);
+  font-size: clamp(1.2rem, 3.44vw, 2.88rem);
   line-height: 1.15;
   text-decoration: none;
   overflow-wrap: anywhere;
