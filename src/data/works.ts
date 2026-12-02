@@ -26,23 +26,25 @@ export interface Work {
 
 /**
  * Los títulos son editoriales: el archivo original solo define el slug.
+ * El orden de este objeto es el orden visible: la primera imagen (atardecer)
+ * ocupa el hero y el resto continúa en la cuadrícula.
  * Para añadir una foto: genera las versiones con scripts/build-images.py,
  * súmala al manifiesto y agrega su título aquí.
  */
 const TITLES: Record<string, string> = {
-  arcoiris: "Arcoíris",
-  "hojas-de-loto": "Hojas de loto",
+  atardecer: "Atardecer",
   iceland: "Islandia",
+  barbosa: "Barbosa",
+  arcoiris: "Arcoíris",
+  "animal-amazonas": "Animal del Amazonas",
   puente: "Puente",
   luna: "Luna",
   flores: "Flores",
+  nubes: "Nubes",
+  "hojas-de-loto": "Hojas de loto",
+  otono: "Otoño",
   monis: "Monos",
   pollos: "Pollos",
-  barbosa: "Barbosa",
-  nubes: "Nubes",
-  otono: "Otoño",
-  "animal-amazonas": "Animal del Amazonas",
-  atardecer: "Atardecer",
 };
 
 const entries = manifest as Record<
