@@ -1,0 +1,113 @@
+---
+import "../styles/global.css";
+import { heroWork } from "../data/works";
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = "Erika Alba — Diseño gráfico, ilustración y fotografía",
+  description = "Portafolio de Erika Alba, diseñadora gráfica e ilustradora bogotana. Fotografía de botánica, paisaje y animales.",
+} = Astro.props;
+
+const site = Astro.site ?? new URL("https://erika-alba.vercel.app");
+const canonical = new URL(Astro.url.pathname, site).href;
+const ogImage = new URL("/assets/og.jpg", site).href;
+
+const heroSrcset = heroWork.variants
+  .map((variant) => `/assets/img/${variant.webp} ${variant.width}w`)
+  .join(", ");
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Erika Alba",
+  alternateName: "Erika Alejandra Alba Cañón",
+  jobTitle: "Diseñadora gráfica, ilustradora y fotógrafa",
+  email: "mailto:erikaalbca@unisabana.edu.co",
+  url: canonical,
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Bogotá",
+    addressCountry: "CO",
+  },
+  sameAs: [
+    "https://www.instagram.com/aleja_foto",
+    "https://www.behance.net/erikaalba1",
+  ],
+};
+---
+
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="author" content="Erika Alba" />
+    <link rel="canonical" href={canonical} />
+    <meta name="theme-color" content="#f5f1ea" />
+    <meta name="generator" content={Astro.generator} />
+
+    <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/assets/icon-512.png" sizes="512x512" type="image/png" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_CO" />
+    <meta property="og:site_name" content="Erika Alba" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Erika Alba — portafolio de diseño gráfico, ilustración y fotografía"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link
+      rel="preload"
+      href="/assets/fonts/instrument-serif-regular.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/assets/fonts/instrument-serif-italic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="/assets/img/atardecer-960.webp"
+      imagesrcset={heroSrcset}
+      imagesizes="(max-width: 900px) 92vw, 40vw"
+      type="image/webp"
+    />
+
+    <script is:inline>
+      document.documentElement.classList.add("js");
+      window.setTimeout(function () {
+        document.documentElement.classList.add("reveal-ready");
+      }, 4000);
+    </script>
+
+    <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  </head>
+  <body>
+    <a class="skip" href="#trabajo">Saltar al contenido</a>
+    <slot />
+    <script>
+      import "../scripts/main";
+    </script>
+  </body>
+</html>

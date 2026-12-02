@@ -1,0 +1,40 @@
+---
+import { heroWork } from "../data/works";
+
+const srcset = heroWork.variants
+  .map((variant) => `/assets/img/${variant.webp} ${variant.width}w`)
+  .join(", ");
+---
+
+<section class="hero wrap" aria-labelledby="hero-title">
+  <div class="hero-copy" data-hero-copy>
+    <p class="eyebrow">Bogotá, Colombia</p>
+    <h1 id="hero-title">Erika <em>Alba</em></h1>
+    <p class="hero-role">Diseño gráfico · Ilustración · Fotografía</p>
+    <p class="hero-lede">
+      Exploro el color y las formas orgánicas de la naturaleza como punto de partida
+      para imágenes que dialogan entre el diseño y lo ilustrado.
+    </p>
+    <a class="cta" href="#trabajo">Ver trabajo <span aria-hidden="true">↓</span></a>
+  </div>
+
+  <figure class="hero-figure" data-hero-media>
+    <picture>
+      <source
+        type="image/webp"
+        srcset={srcset}
+        sizes="(max-width: 900px) 92vw, 40vw"
+      />
+      <img
+        src={`/assets/img/${heroWork.fallback.jpg ?? heroWork.fallback.webp}`}
+        alt={heroWork.alt}
+        width={heroWork.fallback.width}
+        height={heroWork.fallback.height}
+        fetchpriority="high"
+        decoding="async"
+        data-hero-image
+      />
+    </picture>
+    <figcaption><span>Selección</span><span>{heroWork.title}</span></figcaption>
+  </figure>
+</section>

@@ -1,0 +1,67 @@
+---
+import { portrait } from "../data/works";
+
+const portraitSrcset = portrait.webp
+  .map((variant) => `${variant.src} ${variant.width}w`)
+  .join(", ");
+---
+
+<section id="sobre-mi" class="about wrap" aria-labelledby="about-title" tabindex="-1">
+  <figure class="about-media reveal">
+    <picture>
+      <source
+        type="image/webp"
+        srcset={portraitSrcset}
+        sizes="(max-width: 900px) 90vw, 34vw"
+      />
+      <img
+        src={portrait.fallback.src}
+        alt="Retrato de Erika Alba"
+        width="760"
+        height="760"
+        loading="lazy"
+        decoding="async"
+      />
+    </picture>
+    <figcaption>Bogotá, Colombia</figcaption>
+  </figure>
+
+  <div class="about-text">
+    <h2 id="about-title" class="reveal">Sobre mí</h2>
+    <p class="reveal">
+      Soy diseñadora gráfica bogotana, egresada de Taller Cinco, y actualmente curso
+      una especialización en fotografía. Mi trayectoria visual se ha cimentado en la
+      ilustración y en la exploración constante del color como eje expresivo para dar
+      vida a cada uno de mis proyectos.
+    </p>
+    <p class="reveal">
+      Con el tiempo, mi curiosidad creativa me llevó a incorporar la fotografía dentro
+      de mi proceso artístico, encontrando un interés especial en retratar la botánica,
+      los paisajes y los animales. Hoy busco que ambos lenguajes dialoguen, combinando
+      la sensibilidad del dibujo con una mirada atenta hacia el entorno natural.
+    </p>
+    <p class="reveal">
+      Me interesa cómo las formas orgánicas de la naturaleza pueden transformarse en
+      universos gráficos expresivos: en mi día a día reúno plantas, luces del paisaje
+      y gestos animales que funcionan como punto de partida cromático para mis diseños
+      e ilustraciones.
+    </p>
+
+    <dl class="facts reveal">
+      <div>
+        <dt>Formación</dt>
+        <dd>Diseño gráfico, Taller Cinco</dd>
+      </div>
+      <div>
+        <dt>Actualmente</dt>
+        <dd>Especialización en fotografía</dd>
+      </div>
+      <div>
+        <dt>Base</dt>
+        <dd>Bogotá, Colombia</dd>
+      </div>
+    </dl>
+
+    <p class="about-cta reveal"><a href="#contacto">Escríbeme →</a></p>
+  </div>
+</section>

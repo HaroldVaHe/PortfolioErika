@@ -1,0 +1,11 @@
+img/
+scripts/
+dist/
+.astro/
+node_modules/
+*.pdf
+AboutMe&SocialMedia.txt
+README.md
+.git/
+.gitignore
+.vercelignore

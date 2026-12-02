@@ -1,0 +1,442 @@
+{
+  "arcoiris": {
+    "width": 1452,
+    "height": 1083,
+    "variants": [
+      {
+        "width": 640,
+        "height": 477,
+        "webp": "arcoiris-640.webp",
+        "quality": 82,
+        "webp_kb": 74
+      },
+      {
+        "width": 960,
+        "height": 716,
+        "webp": "arcoiris-960.webp",
+        "quality": 82,
+        "webp_kb": 170
+      },
+      {
+        "width": 1280,
+        "height": 955,
+        "webp": "arcoiris-1280.webp",
+        "quality": 82,
+        "jpg": "arcoiris-1280.jpg",
+        "jpg_kb": 305,
+        "webp_kb": 287
+      },
+      {
+        "width": 1452,
+        "height": 1083,
+        "webp": "arcoiris-1452.webp",
+        "quality": 82,
+        "webp_kb": 361
+      }
+    ]
+  },
+  "hojas-de-loto": {
+    "width": 1600,
+    "height": 2134,
+    "variants": [
+      {
+        "width": 640,
+        "height": 854,
+        "webp": "hojas-de-loto-640.webp",
+        "quality": 78,
+        "webp_kb": 118
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "webp": "hojas-de-loto-960.webp",
+        "quality": 74,
+        "webp_kb": 244
+      },
+      {
+        "width": 1280,
+        "height": 1707,
+        "webp": "hojas-de-loto-1280.webp",
+        "quality": 66,
+        "jpg": "hojas-de-loto-1280.jpg",
+        "jpg_kb": 599,
+        "webp_kb": 402
+      },
+      {
+        "width": 1600,
+        "height": 2134,
+        "webp": "hojas-de-loto-1600.webp",
+        "quality": 66,
+        "webp_kb": 618
+      }
+    ]
+  },
+  "iceland": {
+    "width": 1600,
+    "height": 2134,
+    "variants": [
+      {
+        "width": 640,
+        "height": 854,
+        "webp": "iceland-640.webp",
+        "quality": 82,
+        "webp_kb": 77
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "webp": "iceland-960.webp",
+        "quality": 82,
+        "webp_kb": 175
+      },
+      {
+        "width": 1280,
+        "height": 1707,
+        "webp": "iceland-1280.webp",
+        "quality": 82,
+        "jpg": "iceland-1280.jpg",
+        "jpg_kb": 403,
+        "webp_kb": 342
+      },
+      {
+        "width": 1600,
+        "height": 2134,
+        "webp": "iceland-1600.webp",
+        "quality": 74,
+        "webp_kb": 457
+      }
+    ]
+  },
+  "puente": {
+    "width": 1452,
+    "height": 1083,
+    "variants": [
+      {
+        "width": 640,
+        "height": 477,
+        "webp": "puente-640.webp",
+        "quality": 82,
+        "webp_kb": 57
+      },
+      {
+        "width": 960,
+        "height": 716,
+        "webp": "puente-960.webp",
+        "quality": 82,
+        "webp_kb": 138
+      },
+      {
+        "width": 1280,
+        "height": 955,
+        "webp": "puente-1280.webp",
+        "quality": 82,
+        "jpg": "puente-1280.jpg",
+        "jpg_kb": 279,
+        "webp_kb": 252
+      },
+      {
+        "width": 1452,
+        "height": 1083,
+        "webp": "puente-1452.webp",
+        "quality": 82,
+        "webp_kb": 340
+      }
+    ]
+  },
+  "luna": {
+    "width": 1600,
+    "height": 2134,
+    "variants": [
+      {
+        "width": 640,
+        "height": 854,
+        "webp": "luna-640.webp",
+        "quality": 82,
+        "webp_kb": 14
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "webp": "luna-960.webp",
+        "quality": 82,
+        "webp_kb": 29
+      },
+      {
+        "width": 1280,
+        "height": 1707,
+        "webp": "luna-1280.webp",
+        "quality": 82,
+        "jpg": "luna-1280.jpg",
+        "jpg_kb": 100,
+        "webp_kb": 45
+      },
+      {
+        "width": 1600,
+        "height": 2134,
+        "webp": "luna-1600.webp",
+        "quality": 82,
+        "webp_kb": 66
+      }
+    ]
+  },
+  "flores": {
+    "width": 1600,
+    "height": 2134,
+    "variants": [
+      {
+        "width": 640,
+        "height": 854,
+        "webp": "flores-640.webp",
+        "quality": 82,
+        "webp_kb": 36
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "webp": "flores-960.webp",
+        "quality": 82,
+        "webp_kb": 66
+      },
+      {
+        "width": 1280,
+        "height": 1707,
+        "webp": "flores-1280.webp",
+        "quality": 82,
+        "jpg": "flores-1280.jpg",
+        "jpg_kb": 240,
+        "webp_kb": 122
+      },
+      {
+        "width": 1600,
+        "height": 2134,
+        "webp": "flores-1600.webp",
+        "quality": 82,
+        "webp_kb": 285
+      }
+    ]
+  },
+  "monis": {
+    "width": 1452,
+    "height": 916,
+    "variants": [
+      {
+        "width": 640,
+        "height": 404,
+        "webp": "monis-640.webp",
+        "quality": 82,
+        "webp_kb": 72
+      },
+      {
+        "width": 960,
+        "height": 606,
+        "webp": "monis-960.webp",
+        "quality": 82,
+        "webp_kb": 137
+      },
+      {
+        "width": 1280,
+        "height": 807,
+        "webp": "monis-1280.webp",
+        "quality": 82,
+        "jpg": "monis-1280.jpg",
+        "jpg_kb": 241,
+        "webp_kb": 201
+      },
+      {
+        "width": 1452,
+        "height": 916,
+        "webp": "monis-1452.webp",
+        "quality": 82,
+        "webp_kb": 234
+      }
+    ]
+  },
+  "pollos": {
+    "width": 1452,
+    "height": 970,
+    "variants": [
+      {
+        "width": 640,
+        "height": 428,
+        "webp": "pollos-640.webp",
+        "quality": 82,
+        "webp_kb": 74
+      },
+      {
+        "width": 960,
+        "height": 641,
+        "webp": "pollos-960.webp",
+        "quality": 82,
+        "webp_kb": 165
+      },
+      {
+        "width": 1280,
+        "height": 855,
+        "webp": "pollos-1280.webp",
+        "quality": 82,
+        "jpg": "pollos-1280.jpg",
+        "jpg_kb": 308,
+        "webp_kb": 298
+      },
+      {
+        "width": 1452,
+        "height": 970,
+        "webp": "pollos-1452.webp",
+        "quality": 82,
+        "webp_kb": 406
+      }
+    ]
+  },
+  "barbosa": {
+    "width": 990,
+    "height": 1325,
+    "variants": [
+      {
+        "width": 640,
+        "height": 857,
+        "webp": "barbosa-640.webp",
+        "quality": 78,
+        "webp_kb": 119
+      },
+      {
+        "width": 990,
+        "height": 1325,
+        "webp": "barbosa-990.webp",
+        "quality": 74,
+        "jpg": "barbosa-990.jpg",
+        "jpg_kb": 371,
+        "webp_kb": 266
+      }
+    ]
+  },
+  "nubes": {
+    "width": 1452,
+    "height": 1083,
+    "variants": [
+      {
+        "width": 640,
+        "height": 477,
+        "webp": "nubes-640.webp",
+        "quality": 82,
+        "webp_kb": 30
+      },
+      {
+        "width": 960,
+        "height": 716,
+        "webp": "nubes-960.webp",
+        "quality": 82,
+        "webp_kb": 59
+      },
+      {
+        "width": 1280,
+        "height": 955,
+        "webp": "nubes-1280.webp",
+        "quality": 82,
+        "jpg": "nubes-1280.jpg",
+        "jpg_kb": 153,
+        "webp_kb": 91
+      },
+      {
+        "width": 1452,
+        "height": 1083,
+        "webp": "nubes-1452.webp",
+        "quality": 82,
+        "webp_kb": 115
+      }
+    ]
+  },
+  "otono": {
+    "width": 1600,
+    "height": 2134,
+    "variants": [
+      {
+        "width": 640,
+        "height": 854,
+        "webp": "otono-640.webp",
+        "quality": 66,
+        "webp_kb": 206
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "webp": "otono-960.webp",
+        "quality": 66,
+        "webp_kb": 537
+      },
+      {
+        "width": 1280,
+        "height": 1707,
+        "webp": "otono-1280.webp",
+        "quality": 66,
+        "jpg": "otono-1280.jpg",
+        "jpg_kb": 1172,
+        "webp_kb": 1033
+      },
+      {
+        "width": 1600,
+        "height": 2134,
+        "webp": "otono-1600.webp",
+        "quality": 66,
+        "webp_kb": 1718
+      }
+    ]
+  },
+  "animal-amazonas": {
+    "width": 1600,
+    "height": 2134,
+    "variants": [
+      {
+        "width": 640,
+        "height": 854,
+        "webp": "animal-amazonas-640.webp",
+        "quality": 82,
+        "webp_kb": 52
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "webp": "animal-amazonas-960.webp",
+        "quality": 82,
+        "webp_kb": 99
+      },
+      {
+        "width": 1280,
+        "height": 1707,
+        "webp": "animal-amazonas-1280.webp",
+        "quality": 82,
+        "jpg": "animal-amazonas-1280.jpg",
+        "jpg_kb": 228,
+        "webp_kb": 155
+      },
+      {
+        "width": 1600,
+        "height": 2134,
+        "webp": "animal-amazonas-1600.webp",
+        "quality": 82,
+        "webp_kb": 220
+      }
+    ]
+  },
+  "atardecer": {
+    "width": 960,
+    "height": 1280,
+    "variants": [
+      {
+        "width": 640,
+        "height": 853,
+        "webp": "atardecer-640.webp",
+        "quality": 78,
+        "webp_kb": 126
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "webp": "atardecer-960.webp",
+        "quality": 66,
+        "jpg": "atardecer-960.jpg",
+        "jpg_kb": 366,
+        "webp_kb": 281
+      }
+    ]
+  }
+}

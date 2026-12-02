@@ -1,0 +1,50 @@
+---
+import type { Work } from "../data/works";
+
+interface Props {
+  work: Work;
+  index: number;
+}
+
+const { work, index } = Astro.props;
+
+const srcset = work.variants
+  .map((variant) => `/assets/img/${variant.webp} ${variant.width}w`)
+  .join(", ");
+
+const fullSrc = `/assets/img/${work.full.webp}`;
+const fallbackSrc = `/assets/img/${work.fallback.jpg ?? work.fallback.webp}`;
+const label = String(index + 1).padStart(2, "0");
+---
+
+<figure class="work-item reveal">
+  <button
+    class="work-open"
+    type="button"
+    data-full={fullSrc}
+    data-title={work.title}
+    aria-label={`Ampliar ${work.title}`}
+  >
+    <span class="work-media">
+      <picture>
+        <source
+          type="image/webp"
+          srcset={srcset}
+          sizes="(max-width: 680px) 92vw, (max-width: 1100px) 44vw, 30vw"
+        />
+        <img
+          src={fallbackSrc}
+          alt={work.alt}
+          width={work.fallback.width}
+          height={work.fallback.height}
+          loading="lazy"
+          decoding="async"
+        />
+      </picture>
+    </span>
+    <span class="work-caption">
+      <span class="work-index">{label}</span>
+      <span>{work.title}</span>
+    </span>
+  </button>
+</figure>

@@ -1,0 +1,17 @@
+---
+import WorkItem from "./WorkItem.astro";
+import { gridWorks } from "../data/works";
+---
+
+<section id="trabajo" class="work wrap" aria-labelledby="work-title" tabindex="-1">
+  <header class="section-head">
+    <h2 id="work-title">Trabajo</h2>
+    <p class="section-note">
+      Una selección de registros visuales sobre botánica, paisaje y animales.
+    </p>
+  </header>
+
+  <div class="grid">
+    {gridWorks.map((work, index) => <WorkItem work={work} index={index} />)}
+  </div>
+</section>
