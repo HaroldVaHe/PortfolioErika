@@ -16,6 +16,14 @@
   font-style: italic;
   font-display: swap;
 }
+/* Solo para la declaración de artista. */
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/plus-jakarta-sans-latin.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
 
 :root {
   color-scheme: light;
@@ -279,14 +287,17 @@ h2 {
   z-index: 1;
   max-width: 26ch;
   margin: 0;
-  font-family: var(--serif);
+  font-family: "Plus Jakarta Sans", var(--sans);
   font-size: clamp(1.9rem, 4.4vw, 3.9rem);
-  line-height: 1.06;
-  letter-spacing: -0.005em;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  font-weight: 400;
+  text-wrap: balance;
 }
 
 .statement-sig {
   margin: 2.4rem 0 0;
+  font-family: "Plus Jakarta Sans", var(--sans);
   font-size: 0.68rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
